@@ -1,0 +1,11 @@
+If Icarus Verilog (iverilog and vvp) is installed:
+
+From DSD_Lab2_DE10_Standard directory:
+
+iverilog -g2012 -s tb_lab2_core -o sim_core.vvp simulation/tb_lab2_core.v rtl/hex7seg.v rtl/alu4.v
+vvp sim_core.vvp
+
+iverilog -g2012 -s tb_lab2_sequential -o sim_seq.vvp simulation/tb_lab2_sequential.v rtl/counters.v rtl/shift_registers.v
+vvp sim_seq.vvp
+
+For Experiment 6, compile Verilog+VHDL together in Quartus rather than Icarus.
