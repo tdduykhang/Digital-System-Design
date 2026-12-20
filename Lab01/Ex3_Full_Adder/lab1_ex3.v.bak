@@ -1,0 +1,26 @@
+module lab1_ex3(input [9:0] SW, output reg [9:0] LEDR);
+    wire [1:0] df;
+    wire [1:0] bh;
+    wire [1:0] gl;
+    wire [1:0] alt;
+    full_adder_DF U1(SW[0], SW[1], SW[2], df[0], df[1]);
+    full_adder_BH U2(SW[0], SW[1], SW[2], bh[0], bh[1]);
+    full_adder_GL U3(SW[0], SW[1], SW[2], gl[0], gl[1]);
+    full_adder_CASE U4(SW[0], SW[1], SW[2], alt[0], alt[1]);
+
+    wire [1:0] iff;
+    full_adder_IF U5(SW[0], SW[1], SW[2], iff[0], iff[1]);
+
+    always @(*) begin
+        LEDR = 10'b0;
+        case (SW[9:8])
+            2'b00: LEDR[1:0] = df;
+            2'b01: LEDR[1:0] = bh;
+            2'b10: LEDR[1:0] = gl;
+            2'b11: LEDR[1:0] = alt;
+            default: LEDR = 10'b0;
+        endcase
+        LEDR[3:2] = iff;
+        LEDR[9:8] = SW[9:8];
+    end
+endmodule

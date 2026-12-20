@@ -1,0 +1,1 @@
+SW0=A, SW1=B. LEDR0=Sum, LEDR1=Carry. SW9:8=00 DF, 01 BH, 10 GL, 11 off.

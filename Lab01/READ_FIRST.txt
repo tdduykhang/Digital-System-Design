@@ -1,0 +1,12 @@
+DSD LAB 1 - DE10-Standard
+1. Extract ZIP to a short path without spaces (e.g. D:/DSD_Lab1).
+2. Open each lab1_exN.qpf in Quartus Prime Standard/Lite with Cyclone V support.
+3. Pin locations already included in QSF. Verify JP3 VCCIO before compiling/programming: SW IO standard assumes 2.5 V; if different, adjust SW IO standard to match board and manual. LEDR and KEY use 3.3-V LVTTL.
+4. Processing > Start Compilation. Tools > Programmer > Hardware Setup > USB-Blaster II > add output_files/lab1_exN.sof if needed > Program/Configure > Start.
+5. Read TEST_BOARD.txt in each folder and test switches/LEDs. Capture actual board photos.
+6. Questa/ModelSim: cd into exercise folder (use quotes for paths); type do run.do. Capture waveform and PASS transcript. Testbench tests core models, not board wrapper. Do not synthesize testbench.
+7. To see schematic: Tools > Netlist Viewers > RTL Viewer after Analysis & Synthesis.
+8. de10_pins.tcl is optional (for a newly created project); QSF already includes assignments. Run in Quartus Tcl Console: source de10_pins.tcl. Do not import twice.
+
+Source: DSD Lab 1 manual, 12/10/2026; Terasic DE10-Standard User Manual, 20 March 2018, tables 3-6 to 3-8.
+Corrections: Ex1 missing XNOR port and procedural assign; Ex3 case concatenation, port case and carry gate; Ex4 adds behavioral version per general objectives; Ex5 complete if/else; Ex6 correct select bit order; Ex7 structural only, per specific exercise. Board mapping is adapted to DE10; Ex4 uses KEY for model selection, Ex7 uses data banks due to limited switches. Identical logic may be merged by Quartus synthesis.

@@ -1,0 +1,1 @@
+SW1:0 = data; SW2:2 = select. LEDR0=Y. SW9:8=00 DF, 01 BH, 10 GL, 11 off.

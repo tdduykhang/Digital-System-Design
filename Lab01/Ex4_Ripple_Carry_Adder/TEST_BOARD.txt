@@ -1,0 +1,1 @@
+SW3:0=A, SW7:4=B, SW8=Cin. KEY1:0 released=DF; press KEY0=BH; press KEY1=GL; both pressed=off. LEDR4:0=Carry,Sum. LEDR9:8=mode. Example A=15 B=1 Cin=0 => 10000.

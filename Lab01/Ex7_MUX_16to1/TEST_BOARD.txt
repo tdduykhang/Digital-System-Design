@@ -1,0 +1,1 @@
+SW3:0=select 0..15. SW9:8 selects data bank 0..3. SW7:4 sets four bits in selected bank; all other banks are zero. LEDR0=Y, LEDR4:1=select, LEDR9:8=bank. Example bank=10, data=0100, select=1010 => Y=1. Full 16 independent data inputs available in simulation. Structural circuit uses exactly five MUX 4:1.
