@@ -1,0 +1,27 @@
+$date
+	Mon Nov 23 19:58:26 2026
+$end
+$version
+	Questa Altera Starter FPGA Edition Version 2025.2
+$end
+$timescale
+	1ps
+$end
+
+$scope module tb_top $end
+
+$scope task report $end
+$upscope $end
+
+$scope module dut $end
+
+$scope module imem $end
+$var parameter 112 ! FILE $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b111000001110010011011110110011101011111011000100101111101100001011011000111010100101110011001000110000101110100 !
+$end

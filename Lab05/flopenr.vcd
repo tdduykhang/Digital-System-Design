@@ -1,0 +1,19 @@
+$date
+	Mon Nov 23 10:09:39 2026
+$end
+$version
+	Questa Altera Starter FPGA Edition Version 2025.2
+$end
+$timescale
+	1ps
+$end
+
+$scope module tb_flopenr $end
+
+$scope task expect $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+$end
